@@ -1,0 +1,11 @@
+user_id,username,role,zone,state,hospital
+U001,jai,Hospital_Manager,South,Tamil Nadu,Apollo Chennai
+U002,ram,Regional_Manager,South,Tamil Nadu,ALL
+U003,kumar,Doctor,South,Tamil Nadu,Apollo Chennai
+U004,priya,Doctor,South,Tamil Nadu,Apollo Madurai
+U005,suresh,Analyst,West,Maharashtra,Apollo Mumbai
+U006,anitha,Hospital_Manager,West,Maharashtra,Apollo Pune
+U007,ravi,Regional_Manager,North,Delhi,ALL
+U008,meena,Doctor,North,Delhi,Apollo Delhi
+U009,arun,Analyst,East,West Bengal,Apollo Kolkata
+U010,david,Admin,ALL,ALL,ALL

@@ -1,0 +1,11 @@
+visit_id,patient_id,patient_name,hospital,department,doctor,admission_date,discharge_date,treatment_type,bill_amount
+V001,P001,Ramesh,Apollo Chennai,Cardiology,Dr Kumar,2026-01-01,2026-01-05,Heart Checkup,25000
+V002,P002,Suresh,Apollo Chennai,Neurology,Dr Rajesh,2026-01-02,2026-01-07,Brain Scan,35000
+V003,P003,Priya,Apollo Madurai,Orthopedics,Dr Priya,2026-01-03,2026-01-08,Knee Surgery,50000
+V004,P004,Anitha,Apollo Coimbatore,Oncology,Dr Anitha,2026-01-04,2026-01-10,Cancer Treatment,80000
+V005,P005,Ravi,Apollo Bangalore,Pediatrics,Dr Ravi,2026-01-05,2026-01-06,Fever Treatment,10000
+V006,P006,Meena,Apollo Hyderabad,Dermatology,Dr Suresh,2026-01-06,2026-01-08,Skin Treatment,15000
+V007,P007,Arun,Apollo Mumbai,ICU,Dr John,2026-01-07,2026-01-15,Critical Care,120000
+V008,P008,Karthik,Apollo Pune,ENT,Dr Meena,2026-01-08,2026-01-09,Ear Surgery,20000
+V009,P009,Divya,Apollo Delhi,Urology,Dr Arun,2026-01-09,2026-01-12,Stone Removal,40000
+V010,P010,Vijay,Apollo Kolkata,Emergency,Dr David,2026-01-10,2026-01-11,Accident Care,30000

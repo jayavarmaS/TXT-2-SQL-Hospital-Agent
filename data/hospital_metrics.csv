@@ -1,0 +1,12 @@
+hospital,month,admissions,discharges,revenue,occupancy_rate
+Apollo Chennai,Jan,2500,2300,4500000,87
+Apollo Madurai,Jan,1800,1700,3200000,82
+Apollo Coimbatore,Jan,2100,2000,3800000,85
+Apollo Bangalore,Jan,2900,2700,5100000,91
+Apollo Hyderabad,Jan,2600,2500,4700000,88
+Apollo Mumbai,Jan,3100,2950,5800000,93
+Apollo Pune,Jan,2200,2100,4000000,84
+Apollo Delhi,Jan,3300,3100,6200000,94
+Apollo Kolkata,Jan,2000,1900,3600000,83
+Apollo Ahmedabad,Jan,1900,1800,3400000,81
+Apollo Chennai,mar,2500,2300,4500000,87

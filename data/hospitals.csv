@@ -1,0 +1,11 @@
+hospital_id,hospital_name,city,state,zone
+H001,Apollo Chennai,Chennai,Tamil Nadu,South-A
+H002,Apollo Madurai,Madurai,Tamil Nadu,South-B
+H003,Apollo Coimbatore,Coimbatore,Tamil Nadu,South-C
+H004,Apollo Bangalore,Bangalore,Karnataka,South-D
+H005,Apollo Hyderabad,Hyderabad,Telangana,South-E
+H006,Apollo Mumbai,Mumbai,Maharashtra,West-A
+H007,Apollo Pune,Pune,Maharashtra,West-B
+H008,Apollo Delhi,Delhi,Delhi,North-A
+H009,Apollo Kolkata,Kolkata,West Bengal,East-A
+H010,Apollo Ahmedabad,Ahmedabad,Gujarat,West-C

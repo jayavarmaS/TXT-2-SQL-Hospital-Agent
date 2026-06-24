@@ -1,0 +1,6 @@
+role,access_scope
+Admin,all
+Regional_Manager,zone
+Hospital_Manager,hospital
+Doctor,hospital
+Analyst,zone

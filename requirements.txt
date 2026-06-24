@@ -1,0 +1,28 @@
+uv add fastapi
+uv add uvicorn
+uv add langgraph
+uv add langchain
+uv add langchain-core
+uv add langchain-google-vertexai
+uv add google-genai
+
+uv add pymilvus
+uv add redis
+
+uv add sqlalchemy
+uv add asyncpg
+
+uv add pandas
+uv add numpy
+
+uv add pydantic
+uv add pydantic-settings
+
+uv add python-dotenv
+
+uv add httpx
+uv add tenacity
+
+uv add sentence-transformers
+
+uv add boto3

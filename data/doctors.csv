@@ -1,0 +1,11 @@
+doctor_id,doctor_name,department
+DR001,Dr Kumar,Cardiology
+DR002,Dr Rajesh,Neurology
+DR003,Dr Priya,Orthopedics
+DR004,Dr Anitha,Oncology
+DR005,Dr Ravi,Pediatrics
+DR006,Dr Suresh,Dermatology
+DR007,Dr Meena,ENT
+DR008,Dr Arun,Urology
+DR009,Dr John,ICU
+DR010,Dr David,Emergency
